@@ -5,18 +5,18 @@
   "private": true,
   "dependencies": {
     "@nativescript/core": "https://pkg.pr.new/@nativescript/core@6122649",
-    "@triniwiz/nativescript-masonkit": "^1.0.0-rc.0",
+    "@triniwiz/nativescript-masonkit": "^1.0.0-rc.1",
     "@valor/nativescript-websockets": "^2.0.2",
     "nativescript-vue": "3.1.2"
   },
   "devDependencies": {
     "@nativescript/ios": "9.1.0",
-   "@nativescript/linux": "0.1.0-alpha.8",
+    "@nativescript/linux": "0.1.0-alpha.8",
     "@nativescript/tailwind": "~4.0.10",
     "@nativescript/types": "~9.1.1",
     "@nativescript/vite": "https://pkg.pr.new/@nativescript/vite@6122649",
     "@nativescript/webpack": "https://pkg.pr.new/@nativescript/webpack@6122649",
-    "@nativescript/windows": "1.0.0-beta.29",
+    "@nativescript/windows": "1.0.0-beta.30",
     "@types/node": "~26.5.0",
     "@vitejs/plugin-vue": "^6.0.9",
     "@vitejs/plugin-vue-jsx": "^5.1.6",
