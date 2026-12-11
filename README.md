@@ -90,9 +90,9 @@ declares support for Linux, so a plain `npm install` stops with `EBADPLATFORM`.
 These can be removed once the fixes are released:
 
 - `@nativescript/core` and `@nativescript/vite` are installed through pkg.pr.new from
-  [NativeScript/NativeScript#11620](https://github.com/NativeScript/NativeScript/pull/11620),
-  which is the `feat/linux` branch. It builds on `feat/windows`, which includes
-  percentage sizes inside MasonKit layouts.
+  [NativeScript/NativeScript#11730](https://github.com/NativeScript/NativeScript/pull/11730),
+  which is the `feat/xbox` branch. It builds on `feat/linux` and `feat/windows`;
+  `feat/windows` includes percentage sizes inside MasonKit layouts.
 - `@nativescript/windows` is pinned to an exact beta, because a caret range
   would pick up newer betas before they're tested with this template.
 - `@nativescript/linux` is pinned to an exact alpha.
