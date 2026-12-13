@@ -10,18 +10,18 @@
     "nativescript-vue": "3.1.2"
   },
   "devDependencies": {
-    "@nativescript/android": "9.1.3-next.2026-12-09-48374585322",
-    "@nativescript/ios": "9.1.2-next.2026-12-10-48608944822",
-    "@nativescript/linux": "0.1.0-alpha.15",
+    "@nativescript/android": "9.1.3-next.2026-12-12-48922426921",
+    "@nativescript/ios": "9.2.0-next.2026-12-12-48962657563",
+    "@nativescript/linux": "0.1.0-alpha.16",
     "@nativescript/tailwind": "~4.0.10",
     "@nativescript/types": "~9.1.1",
     "@nativescript/vite": "https://pkg.pr.new/@nativescript/vite@47465cf",
     "@nativescript/webpack": "https://pkg.pr.new/@nativescript/webpack@47465cf",
-    "@nativescript/windows": "1.0.0-beta.37",
+    "@nativescript/windows": "1.0.0-beta.39",
     "@types/node": "~26.5.0",
     "@vitejs/plugin-vue": "^6.0.9",
     "@vitejs/plugin-vue-jsx": "^5.1.6",
-    "nativescript": "9.1.3-dev.2026-12-11-48715652113",
+    "nativescript": "9.1.3-dev.2026-12-12-48942639133",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.11"
